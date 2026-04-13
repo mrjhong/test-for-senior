@@ -1,0 +1,10 @@
+destino=token-ana
+titulo=Pedido enviado
+mensaje=Tu pedido ya va en camino.
+metadata={'pedido_id': 9152, 'prioridad': 'alta'}
+---
+destino=token-ana
+titulo=Pedido enviado
+mensaje=Tu pedido ya va en camino.
+metadata={'pedido_id': 9152, 'prioridad': 'alta'}
+---

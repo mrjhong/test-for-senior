@@ -1,0 +1,9 @@
+{
+  "name": "ejercicio-3-ttl-cache",
+  "version": "1.0.0",
+  "description": "Cache TTL con limite de capacidad",
+  "main": "ttl_cache.js",
+  "scripts": {
+    "start": "node ttl_cache.js"
+  }
+}

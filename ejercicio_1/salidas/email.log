@@ -1,0 +1,10 @@
+destino=ana@example.com
+titulo=Pedido enviado
+mensaje=Tu pedido ya va en camino.
+metadata={'pedido_id': 9152, 'prioridad': 'alta'}
+---
+destino=ana@example.com
+titulo=Pedido enviado
+mensaje=Tu pedido ya va en camino.
+metadata={'pedido_id': 9152, 'prioridad': 'alta'}
+---
